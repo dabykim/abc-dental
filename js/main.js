@@ -124,7 +124,7 @@
       // Replace href with the clinic's real Naver booking / Kakao channel URL when available.
       if (btn.getAttribute('href') !== '#contact') return;
       e.preventDefault();
-      showToast(btn.dataset.channel === 'naver' ? '네이버 예약 페이지로 연결됩니다 (시안용 안내)' : '카카오톡 상담 채널로 연결됩니다 (시안용 안내)');
+      showToast('채널 개설중입니다');
     });
   });
 })();
